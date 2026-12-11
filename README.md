@@ -1,5 +1,7 @@
 # Resolution of Question 3 from Savchenko & Zarichnyi (2015) on Compact Fuzzy mm-Spaces
 
+[![unsolved-science PR #4906](https://img.shields.io/badge/unsolved--science-PR%20%234906-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4906)
+
 Standalone, first-principles **Lean 4 (`v4.36.0`, `Init`-only, zero external imports)** formalization and Python verification of the complete resolution of both parts of **Question 3** (p. 111) from A. Savchenko and M. Zarichnyi, *Open problems in the theory of fuzzy metric spaces*, *Matematychni Studii* **43**(1), 2015, pp. 110–112 (`FORM-20646`, DOI: `10.15330/ms.43.1.110-112`), using the fuzzy Prokhorov metric $`M_P`$ of Repovš–Savchenko–Zarichnyi (2011) under the Łukasiewicz t-norm $a * b = \max\{a + b - 1, 0\}$.
 
 ## Problem Statement (Verbatim, p. 111)
