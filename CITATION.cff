@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Resolution of Question 3 from Savchenko & Zarichnyi (2015) on Compact Fuzzy mm-Spaces"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/fuzzy-gromov-prokhorov-q3-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
